@@ -66,3 +66,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Keep upstream NCCL source snapshots complete (their Makefiles are source, not build output)
+!/releases/**/Makefile
